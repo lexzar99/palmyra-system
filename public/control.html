@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sv" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Palmyra Kontroll</title>
+    <link rel="stylesheet" href="css/control.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="top-bar">
+        <h1>PALMYRA</h1>
+    </header>
+
+    <!-- Pagination dots & arrows moved above the grid -->
+    <div class="pagination">
+        <button id="prevBtn" class="btn btn-nav">◀</button>
+        <div class="dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+            <span class="dot" data-index="3"></span>
+            <span class="dot" data-index="4"></span>
+        </div>
+        <button id="nextBtn" class="btn btn-nav">▶</button>
+    </div>
+
+    <div class="main-content" id="swipeArea">
+        <div class="pages-container" id="pagesContainer">
+            <!-- Page 1: 1-19 -->
+            <div class="page" id="page-1">
+                <div class="number-grid" id="grid-1"></div>
+            </div>
+            <!-- Page 2: 20-39 -->
+            <div class="page" id="page-2">
+                <div class="number-grid" id="grid-2"></div>
+            </div>
+            <!-- Page 3: 40-59 -->
+            <div class="page" id="page-3">
+                <div class="number-grid" id="grid-3"></div>
+            </div>
+            <!-- Page 4: 60-79 -->
+            <div class="page" id="page-4">
+                <div class="number-grid" id="grid-4"></div>
+            </div>
+            <!-- Page 5: 80-99 -->
+            <div class="page" id="page-5">
+                <div class="number-grid" id="grid-5"></div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Bottom Action Bar -->
+    <div class="bottom-bar">
+        <button id="recallBtn" class="btn btn-action btn-recall">↺ Återkalla</button>
+        <button id="spotifyToggleBtn" class="btn btn-action btn-spotify" title="Visa/dölj Spotify på display">🎵</button>
+        <button id="clearAllBtn" class="btn btn-action btn-danger">🗑 Rensa</button>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/control.js"></script>
+</body>
+</html>

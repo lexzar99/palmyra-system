@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palmyra Display</title>
+    <link rel="stylesheet" href="css/display.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animations" id="bgAnimations">
+        <div class="bg-glow bg-glow-1"></div>
+        <div class="bg-glow bg-glow-2"></div>
+        <div class="bg-glow bg-glow-3"></div>
+        <div class="scan-line"></div>
+        
+        <div class="shooting-stars-container">
+            <div class="twinkle-layer">
+                <div class="twinkle-star"></div>
+                <div class="twinkle-star"></div>
+                <div class="twinkle-star"></div>
+                <div class="twinkle-star"></div>
+                <div class="twinkle-star"></div>
+                <div class="twinkle-star"></div>
+                <div class="twinkle-star"></div>
+                <div class="twinkle-star"></div>
+            </div>
+            <div class="star-layer">
+                <div class="star"></div>
+                <div class="star"></div>
+                <div class="star"></div>
+                <div class="star"></div>
+                <div class="star"></div>
+            </div>
+            <div class="dust-layer">
+                <div class="dust"></div>
+                <div class="dust"></div>
+                <div class="dust"></div>
+                <div class="dust"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">PALMYRA</h1>
+            <p class="subtitle">MATEN REDO &mdash; HÄMTA VID DISKEN</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Idle UI -->
+            <div id="idleState" class="idle-state">
+                <div class="idle-icon-wrapper">
+                    <div class="idle-icon-container">
+                        <!-- Cloche -->
+                    <svg class="cooking-icon active cloche-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <path class="steam steam-1" d="M 35 35 Q 25 15 35 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        <path class="steam steam-2" d="M 50 33 Q 60 15 50 0" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+                        <path class="steam steam-3" d="M 65 35 Q 75 15 65 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        <path class="cloche-dome" d="M 20 70 A 30 30 0 0 1 80 70" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                        <path class="cloche-plate" d="M 12 70 L 88 70" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                        <path class="cloche-base" d="M 25 76 L 75 76" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                        <circle class="cloche-handle" cx="50" cy="36" r="4" fill="currentColor"/>
+                    </svg>
+
+                    <!-- Pizza -->
+                    <svg class="cooking-icon pizza-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <path class="pizza-body" d="M 50 55 L 80 35 A 35 35 0 1 1 50 20 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+                        <path class="pizza-slice" d="M 50 55 L 50 20 A 35 35 0 0 1 80 35 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+                    </svg>
+
+                    <!-- Kebab / Doner -->
+                    <svg class="cooking-icon kebab-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="50" y1="10" x2="50" y2="90" stroke="currentColor" stroke-width="3" stroke-linecap="round"/> 
+                        <path class="kebab-meat" d="M 30 20 Q 50 15 70 20 L 75 80 Q 50 85 25 80 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/> 
+                        <line class="doner-knife" x1="20" y1="15" x2="20" y2="45" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                        <path class="doner-slice" d="M 22 55 Q 18 65 25 80" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+
+                    <!-- Pommes -->
+                    <svg class="cooking-icon fries-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <path class="fries-box" d="M 30 45 L 40 90 Q 50 95 60 90 L 70 45 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+                        <line class="fry fry-1" x1="35" y1="45" x2="25" y2="15" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                        <line class="fry fry-2" x1="45" y1="45" x2="40" y2="10" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                        <line class="fry fry-3" x1="55" y1="45" x2="55" y2="12" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                        <line class="fry fry-4" x1="65" y1="45" x2="75" y2="20" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                        <circle class="oil-bubble bubble-1" cx="35" cy="60" r="3" fill="currentColor"/>
+                        <circle class="oil-bubble bubble-2" cx="65" cy="70" r="2" fill="currentColor"/>
+                    </svg>
+
+                    <!-- Rulle -->
+                    <svg class="cooking-icon roll-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <path class="roll-body" d="M 25 65 L 65 25 C 75 15 95 35 85 45 L 45 85 C 35 95 15 75 25 65 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+                        <ellipse class="roll-end" cx="25" cy="65" rx="10" ry="18" transform="rotate(-45 25 65)" fill="none" stroke="currentColor" stroke-width="4"/>
+                        <path class="roll-lines" d="M 40 50 L 55 35 M 50 60 L 65 45 M 60 70 L 75 55" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                </div>
+                <div class="idle-text-wrapper">
+                    <p class="idle-text" id="randomIdleText">Välkommen! Din mat tillagas.</p>
+                </div>
+            </div>
+
+            <!-- Active UI -->
+            <div id="activeState" class="active-state" style="display: none;">
+                <div class="display-grid" id="displayGrid"></div>
+            </div>
+        </main>
+
+        <!-- Spotify Widget (shown at bottom, toggled by control) -->
+        <div class="spotify-bar" id="spotifyBar">
+            <iframe
+                id="spotifyWidget"
+                src="https://nuttylmao.github.io/spotify-widget?client_id=aea0f110ff0e42e1b033796577711ef5&client_secret=bc7b1117d08a46c88bf54fa5cbb2038b&refresh_token=AQCW0CmDRltmETp7NsZR92-oyDboCvALrc2oKqzhXTJWyStNv25RAeA6gP6cb8GUe2x5bJd4v9lRfAaQnl6zt1_NB2bb0iOW1_LYurOCt1UaNH-tui09lj5PWMa2Xmsz3Cc"
+                frameborder="0"
+                scrolling="no"
+                allowtransparency="true"
+                title="Spotify Now Playing">
+            </iframe>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas overlay for special events (e.g., number 67) -->
+    <canvas id="confetti" style="position: absolute; top:0; left:0; pointer-events:none; z-index:9999; display:none;"></canvas>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <!-- Simple confetti library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="js/display.js"></script>
+</body>
+</html>
